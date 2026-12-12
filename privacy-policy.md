@@ -24,7 +24,11 @@ When you paste or drop a photo or file into a chat, Surnia makes a private tempo
 
 ## Microphone and voice notes
 
-With a model that can listen (Gemma 4 with its add-on), you can record a voice note of up to 30 seconds for the model to hear. The recording is made and processed on your device. While you record, the sound is written to a temporary file in Surnia's private storage, which is deleted as soon as you stop. The note is then kept in memory for the message it is sent with, until you close the app or delete that chat, and is not saved: afterwards the chat shows that a voice note was sent, not the sound. It is never uploaded, and Surnia uses no speech recognition service. Surnia asks for microphone access only when you first record a voice note, and you can turn it off at any time in iOS Settings.
+With a model that can listen (Gemma 4 or MedGemma 2, with its add-on), you can record a voice note of up to 30 seconds for the model to hear. The recording is made and processed on your device. While you record, the sound is written to a temporary file in Surnia's private storage, which is deleted as soon as you stop. The note is then kept in memory for the message it is sent with, until you close the app or delete that chat, and is not saved: afterwards the chat shows that a voice note was sent, not the sound. It is never uploaded, and Surnia uses no speech recognition service. Surnia asks for microphone access only when you first record a voice note, and you can turn it off at any time in iOS Settings.
+
+## Selecting text
+
+Select Text under a message opens its text where you can select a part of it. The selection menu is iOS's own: if you choose Look Up, Translate, Search Web or Share there, iOS handles that text as it does in any app, and some of those services may use the network. Surnia sends nothing by itself.
 
 ## Siri and Shortcuts
 
@@ -58,4 +62,4 @@ Surnia is not directed at children under 13.
 
 Questions: omarluay@42l6.com
 
-_Last updated: November 2026_
+_Last updated: December 2026_

@@ -3,7 +3,7 @@
 
 ## llama.cpp and ggml
 
-https://github.com/ggml-org/llama.cpp (build b12432)
+https://github.com/ggml-org/llama.cpp (build b12977)
 
 MIT License
 
@@ -485,6 +485,7 @@ Each model you download has its own license, shown on its card in Manage models 
 - Phi-4 mini (Microsoft): MIT License — https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/main/LICENSE
 - Gemma 4 (Google): Apache License 2.0 — https://ai.google.dev/gemma/apache_2
 - ALLaM (SDAIA / HUMAIN): Apache License 2.0 — https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview
+- MedGemma 2 (Google): Health AI Developer Foundations Terms of Use — https://developers.google.com/health-ai-developer-foundations/terms. HAI-DEF is provided under and subject to the Health AI Developer Foundations Terms of Use found at https://developers.google.com/health-ai-developer-foundations/terms. MedGemma and anything made from it are subject to the use restrictions in Section 3.2 of those terms, including Google's Health AI Developer Foundations Prohibited Use Policy: https://developers.google.com/health-ai-developer-foundations/prohibited-use-policy
 
 Model files are downloaded from huggingface.co and are not part of this app. This includes the MLX versions of the models, converted from the originals above, which come from the `mlx-community/*` repositories and Liquid AI's `LiquidAI/*-MLX-4bit` repositories.
 
